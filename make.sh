@@ -2,8 +2,8 @@
 
 sjasmplus ./AUDIO/VT1-mfx.asm >/dev/null 2>&1
 
-sjasmplus -exp=MusicPlayer.def ./AudioData.asm
-sjasmplus -exp=MusicPlayer2.def ./AudioData2.asm
+sjasmplus ./AudioData.asm --exp=MusicPlayer.def
+sjasmplus ./AudioData2.asm --exp=MusicPlayer2.def
 
 sjasmplus Main.asm
 if [ $? -ne 0 ]; then
