@@ -44,6 +44,8 @@ Launch the emulator with the compiled snapshot:
 
 This will start CSpect with `ScrollNutter.sna` and display the demo.
 
+`emul.sh` now launches CSpect with `TERM=xterm` to avoid Mono terminfo crashes on terminals that use oversized terminfo entries.
+
 ## Original Info
 
 Tools used in the creation of this demo are SjasmPlus and CSpect, along with Sublime Text 3 as an IDE.
