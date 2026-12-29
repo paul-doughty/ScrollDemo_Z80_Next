@@ -1,4 +1,4 @@
 #!/bin/bash
 
 cd ../ScrollNutter
-TERM=xterm CSpect "-s14 -w3 -cur -brk -zxnext -mmc= ScrollNutter.sna"
+TERM=dumb CSpect "-s14 -w3 -cur -brk -zxnext -mmc= ScrollNutter.sna"
