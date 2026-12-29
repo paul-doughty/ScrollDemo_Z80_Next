@@ -44,7 +44,8 @@ Launch the emulator with the compiled snapshot:
 
 This will start CSpect with `ScrollNutter.sna` and display the demo.
 
-`emul.sh` now launches CSpect with `TERM=xterm` to avoid Mono terminfo crashes on terminals that use oversized terminfo entries.
+`emul.sh` launches CSpect with `TERM=dumb` because Mono cannot read oversized
+modern `xterm` terminfo entries and requires entries smaller than 4K.
 
 ## Original Info
 
